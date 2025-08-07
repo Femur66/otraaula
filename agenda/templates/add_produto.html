@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Produto</title>
+</head>
+<body>
+
+    <h3>Formulário de Cadastro</h3>
+
+    <form action="{% url 'novo_produto' %}" method="POST">
+        {% csrf_token %}
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome"><br>
+        <label for="estoque">Estoque:</label>
+        <input type="int" name="estoque"><br>
+        <button type="submit">Salvar</button>
+    </form>
+    <hr>
+    <a href="{% url 'index' %}">Voltar</a>
+</body>
+</html>
